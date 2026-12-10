@@ -1,7 +1,7 @@
 
 /* GENERAL */
 :root {
-  --pink: #f7a6cc;
+  --pink: #ffcae3;
   --hot-pink: #ec609e;
   --blue: #a9c9e8;
   --light-blue: #dcecf9;
@@ -387,12 +387,15 @@ footer p {
   transform: translateY(-8px) rotate(-2deg);
 }
 
-.work-card:nth-child(2) {
-  background: #ffe2ed;
+
+.work-card:nth-child(odd) {
+  background: var(--light-blue);
 }
 
-.work-card:nth-child(3) {
-  background: var(--cream);
+.work-card:nth-child(even) {
+  background: var(--pink);
+}
+
 }
 
 .work-icon {
@@ -907,4 +910,71 @@ footer p {
 
 .watch-video:hover {
   transform: rotate(0deg) translateY(-4px);
+}
+
+
+/* CONTACT PAGE */
+.contact-page {
+  position: relative;
+  min-height: 100vh;
+  padding: 120px 10% 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--light-blue);
+  text-align: center;
+  overflow: hidden;
+}
+.contact-page h1 {
+  margin: 25px 0;
+  font: 700 clamp(4rem, 8vw, 9rem)
+    "Archivo Black", sans-serif;
+
+  line-height: 1.1;
+  letter-spacing: -5px;
+}
+
+.contact-page h1 em {
+  font-family: "Playfair Display", serif;
+  color: var(--hot-pink);
+}
+
+.contact-page > p {
+  max-width: 550px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.contact-links {
+  margin-top: 40px;
+}
+.contact-button {
+  display: inline-block;
+  padding: 15px 35px;
+  background: var(--pink);
+  border: 2px solid var(--black);
+  box-shadow: 6px 6px 0 var(--black);
+  font: 700 2rem "Caveat", cursive;
+  transform: rotate(-3deg);
+  transition: transform 0.3s;
+}
+.contact-button:hover {
+  transform: rotate(0deg) translateY(-5px);
+}
+
+.contact-note {
+  margin-top: 55px;
+  font: 700 1.6rem "Caveat", cursive;
+}
+
+.contact-flower {
+  position: absolute;
+  top: 15%;
+  right: 10%;
+  font-size: 140px;
+  color: var(--pink);
+  -webkit-text-stroke: 1px var(--black);
+  transform: rotate(20deg);
+  pointer-events: none;
 }
